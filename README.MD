@@ -1,3 +1,5 @@
+> [TBIB Kotlin 2.5 JVM modules and MIT license](tbib/README.md)
+
 <h1 align="center">Compose Utils</h1><br>
 
 <div align="center">
