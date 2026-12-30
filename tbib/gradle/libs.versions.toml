@@ -1,12 +1,11 @@
 [versions]
-kotlin = "2.5.0"
+kotlin = "2.4.21"
 composeMultiplatform = "1.13.0"
 kotlinx-coroutines = "1.11.0"
 
 [libraries]
 compose-uiToolingPreview = { module = "org.jetbrains.compose.ui:ui-tooling-preview", version.ref = "composeMultiplatform" }
 datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.8.0" }
-icons = { module = "org.jetbrains.compose.material:material-icons-extended", version = "1.7.3" }
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "composeMultiplatform" }
 compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "composeMultiplatform" }
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "composeMultiplatform" }

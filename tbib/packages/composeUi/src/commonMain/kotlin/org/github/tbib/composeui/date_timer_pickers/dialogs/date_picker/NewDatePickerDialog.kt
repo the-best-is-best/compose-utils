@@ -20,10 +20,10 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.ChevronRight
+import org.github.tbib.composeui.internal.icons.Icons
+import org.github.tbib.composeui.internal.icons.automirrored.filled.KeyboardArrowLeft
+import org.github.tbib.composeui.internal.icons.automirrored.filled.KeyboardArrowRight
+import org.github.tbib.composeui.internal.icons.filled.ChevronRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface

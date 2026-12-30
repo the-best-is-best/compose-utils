@@ -13,11 +13,11 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Clear
-import androidx.compose.material.icons.outlined.KeyboardArrowDown
-import androidx.compose.material.icons.outlined.KeyboardArrowUp
-import androidx.compose.material.icons.outlined.Search
+import org.github.tbib.composeui.internal.icons.Icons
+import org.github.tbib.composeui.internal.icons.outlined.Clear
+import org.github.tbib.composeui.internal.icons.outlined.KeyboardArrowDown
+import org.github.tbib.composeui.internal.icons.outlined.KeyboardArrowUp
+import org.github.tbib.composeui.internal.icons.outlined.Search
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Text
